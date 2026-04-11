@@ -35,10 +35,10 @@ const features = [
 
 export function TidyworksWhyChooseUs() {
   return (
-    <section className="py-20 px-4 bg-white">
+    <section id="why-us" className="py-20 px-4 bg-white">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-12">
-          <h2 className="text-4xl mb-4 text-[#2BA9B8]">Why Choose Tidyworks?</h2>
+          <h2 className="text-4xl mb-4 text-[#1B7FD4]">Why Choose Tidyworks?</h2>
           <p className="text-lg text-gray-600">Your trusted cleaning partner in South Africa</p>
         </div>
 
@@ -46,9 +46,9 @@ export function TidyworksWhyChooseUs() {
           {features.map((feature, index) => (
             <div 
               key={index}
-              className="flex flex-col items-center text-center p-6 rounded-xl hover:bg-cyan-50 transition-colors"
+              className="flex flex-col items-center text-center p-6 rounded-xl hover:bg-blue-50 transition-colors"
             >
-              <div className="w-16 h-16 bg-gradient-to-br from-[#2BA9B8] to-[#248a96] rounded-full flex items-center justify-center mb-4 shadow-lg">
+              <div className="w-16 h-16 bg-gradient-to-br from-[#1B7FD4] to-[#1569B8] rounded-full flex items-center justify-center mb-4 shadow-lg">
                 <feature.icon className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-xl mb-3 text-gray-800">{feature.title}</h3>
@@ -58,7 +58,7 @@ export function TidyworksWhyChooseUs() {
         </div>
 
         {/* Insurance Notice */}
-        <div className="mt-16 bg-gradient-to-r from-[#2BA9B8] to-[#248a96] text-white rounded-2xl p-8 shadow-xl">
+        <div className="mt-16 bg-gradient-to-r from-[#1B7FD4] to-[#4CB848] text-white rounded-2xl p-8 shadow-xl">
           <div className="text-center max-w-3xl mx-auto">
             <Shield className="w-12 h-12 mx-auto mb-4" />
             <h3 className="text-2xl mb-4">Comprehensive Insurance Coverage</h3>

@@ -28,7 +28,7 @@ export function TidyworksServices() {
     <section id="services" className="py-20 px-4 bg-white">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-12">
-          <h2 className="text-4xl mb-4 text-[#2BA9B8]">Our Services</h2>
+          <h2 className="text-4xl mb-4 text-[#1B7FD4]">Our Services</h2>
           <p className="text-lg text-gray-600">Professional cleaning solutions for every need</p>
         </div>
 
@@ -36,9 +36,9 @@ export function TidyworksServices() {
           {services.map((service, index) => (
             <div 
               key={index}
-              className="bg-gradient-to-br from-cyan-50 to-white p-6 rounded-xl shadow-md hover:shadow-xl transition-shadow border border-cyan-100"
+              className="bg-gradient-to-br from-blue-50 to-white p-6 rounded-xl shadow-md hover:shadow-xl transition-shadow border border-blue-100"
             >
-              <div className="w-14 h-14 bg-[#2BA9B8] rounded-full flex items-center justify-center mb-4">
+              <div className="w-14 h-14 bg-[#1B7FD4] rounded-full flex items-center justify-center mb-4">
                 <service.icon className="w-7 h-7 text-white" />
               </div>
               <h3 className="text-xl mb-3 text-gray-800">{service.title}</h3>
@@ -48,21 +48,21 @@ export function TidyworksServices() {
         </div>
 
         {/* Target Market */}
-        <div className="mt-16 bg-cyan-50 rounded-2xl p-8">
-          <h3 className="text-2xl mb-6 text-center text-[#2BA9B8]">We Serve</h3>
+        <div className="mt-16 bg-blue-50 rounded-2xl p-8">
+          <h3 className="text-2xl mb-6 text-center text-[#1B7FD4]">We Serve</h3>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="bg-white p-6 rounded-lg text-center">
-              <Building2 className="w-10 h-10 text-[#2BA9B8] mx-auto mb-3" />
+              <Building2 className="w-10 h-10 text-[#1B7FD4] mx-auto mb-3" />
               <h4 className="text-lg mb-2">Office Spaces</h4>
               <p className="text-gray-600">Professional workspace cleaning</p>
             </div>
             <div className="bg-white p-6 rounded-lg text-center">
-              <Home className="w-10 h-10 text-[#2BA9B8] mx-auto mb-3" />
+              <Home className="w-10 h-10 text-[#1B7FD4] mx-auto mb-3" />
               <h4 className="text-lg mb-2">Apartments</h4>
               <p className="text-gray-600">1-3 bedroom apartments</p>
             </div>
             <div className="bg-white p-6 rounded-lg text-center">
-              <Package className="w-10 h-10 text-[#2BA9B8] mx-auto mb-3" />
+              <Package className="w-10 h-10 text-[#1B7FD4] mx-auto mb-3" />
               <h4 className="text-lg mb-2">Storage Spaces</h4>
               <p className="text-gray-600">Clean and organized storage</p>
             </div>

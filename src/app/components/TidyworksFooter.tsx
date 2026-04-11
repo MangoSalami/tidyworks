@@ -7,11 +7,11 @@ export function TidyworksFooter() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
           {/* About */}
           <div>
-            <h4 className="text-xl mb-4 text-[#2BA9B8]">Tidyworks Cleaning Services</h4>
+            <h4 className="text-xl mb-4 text-[#1B7FD4]">Tidyworks Cleaning Services</h4>
             <p className="text-gray-300 leading-relaxed mb-4">
               Your trusted partner for professional, eco-friendly cleaning services across South Africa.
             </p>
-            <div className="flex items-center gap-2 text-[#2BA9B8]">
+            <div className="flex items-center gap-2 text-[#4CB848]">
               <Sparkles className="w-5 h-5" />
               <span className="italic">"Leaving spaces spotless"</span>
             </div>
@@ -19,20 +19,20 @@ export function TidyworksFooter() {
 
           {/* Quick Links */}
           <div>
-            <h4 className="text-xl mb-4 text-[#2BA9B8]">Quick Links</h4>
+            <h4 className="text-xl mb-4 text-[#1B7FD4]">Quick Links</h4>
             <ul className="space-y-2">
               <li>
-                <a href="#services" className="text-gray-300 hover:text-[#2BA9B8] transition-colors">
+                <a href="#services" className="text-gray-300 hover:text-[#1B7FD4] transition-colors">
                   Our Services
                 </a>
               </li>
               <li>
-                <a href="#pricing" className="text-gray-300 hover:text-[#2BA9B8] transition-colors">
+                <a href="#pricing" className="text-gray-300 hover:text-[#1B7FD4] transition-colors">
                   Pricing
                 </a>
               </li>
               <li>
-                <a href="#contact" className="text-gray-300 hover:text-[#2BA9B8] transition-colors">
+                <a href="#contact" className="text-gray-300 hover:text-[#1B7FD4] transition-colors">
                   Contact Us
                 </a>
               </li>
@@ -41,16 +41,16 @@ export function TidyworksFooter() {
 
           {/* Contact */}
           <div>
-            <h4 className="text-xl mb-4 text-[#2BA9B8]">Contact</h4>
+            <h4 className="text-xl mb-4 text-[#1B7FD4]">Contact</h4>
             <ul className="space-y-2 text-gray-300">
               <li>
-                <a href="tel:0818909981" className="hover:text-[#2BA9B8] transition-colors">
+                <a href="tel:0818909981" className="hover:text-[#1B7FD4] transition-colors">
                   📞 0818909981
                 </a>
               </li>
               <li>
-                <a href="mailto:tidywork2660@gmail.com" className="hover:text-[#2BA9B8] transition-colors">
-                  ✉️ tidywork2660@gmail.com
+                <a href="mailto:tidyworks@tidyworks.co.za" className="hover:text-[#1B7FD4] transition-colors">
+                  ✉️ tidyworks@tidyworks.co.za
                 </a>
               </li>
               <li>📍 South Africa</li>

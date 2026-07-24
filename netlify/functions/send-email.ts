@@ -20,7 +20,7 @@ export const handler: Handler = async (event) => {
 
     await resend.emails.send({
       from:    'TidyWorks <onboarding@resend.dev>',
-      to:      ['tidyworks@tidyworks.co.za'],
+      to:      ['info@tidyworks.co.za'],
       replyTo: from_email,
       subject: `New Quote Request from ${from_name}`,
       html: `

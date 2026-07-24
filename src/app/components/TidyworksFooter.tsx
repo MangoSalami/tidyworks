@@ -49,8 +49,8 @@ export function TidyworksFooter() {
                 </a>
               </li>
               <li>
-                <a href="mailto:tidyworks@tidyworks.co.za" className="hover:text-[#1B7FD4] transition-colors">
-                  ✉️ tidyworks@tidyworks.co.za
+                <a href="mailto:info@tidyworks.co.za" className="hover:text-[#1B7FD4] transition-colors">
+                  ✉️ info@tidyworks.co.za
                 </a>
               </li>
               <li>📍 South Africa</li>

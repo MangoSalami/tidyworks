@@ -71,7 +71,7 @@ export function TidyworksContact() {
                 </a>
 
                 <a 
-                  href="mailto:tidyworks@tidyworks.co.za" 
+                  href="mailto:info@tidyworks.co.za" 
                   className="flex items-center gap-4 p-4 bg-blue-50 rounded-lg hover:bg-blue-100 transition-colors group"
                 >
                   <div className="w-12 h-12 bg-[#1B7FD4] rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
@@ -79,7 +79,7 @@ export function TidyworksContact() {
                   </div>
                   <div>
                     <p className="text-sm text-gray-600">Email us</p>
-                    <p className="text-lg text-gray-800">tidyworks@tidyworks.co.za</p>
+                    <p className="text-lg text-gray-800">info@tidyworks.co.za</p>
                   </div>
                 </a>
 
